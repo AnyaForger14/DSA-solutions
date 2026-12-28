@@ -51,6 +51,7 @@ My solutions to LeetCode problems, written in Python.
 | 672  | [Bulb Switcher II](https://leetcode.com/problems/Bulb-SwitcherII/) | Medium |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy |
+| 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium |
 ## Folder structure
 
 ```
