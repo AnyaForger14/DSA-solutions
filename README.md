@@ -54,6 +54,7 @@ My solutions to LeetCode problems, written in Python.
 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/Maximum-Profit-from-Valid-Topological-Order-in-DAG/) | Hard |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy |
 ## Folder structure
 
 ```
