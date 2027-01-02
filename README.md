@@ -55,6 +55,7 @@ My solutions to LeetCode problems, written in Python.
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/Maximum-Profit-from-Valid-Topological-Order-in-DAG/) | Hard |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy |
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy |
 ## Folder structure
 
 ```
